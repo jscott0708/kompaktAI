@@ -6,7 +6,7 @@ import java.io.File
 class Skill(val triggers: List<String>, val body: String)
 
 /** Skills are small markdown files: line 1 "triggers: a, b, c" ("*" = always, "@think" = in Think mode), then instructions.
- *  Bundled in assets/skills; add your own as <SD or app files dir>/skills/*.md. Only matching skills are injected (saves RAM + time). */
+ *  Bundled in assets/skills; add your own as <SD or app files dir>/skills/ as .md files. Only matching skills are injected (saves RAM + time). */
 object Skills {
     fun load(ctx: Context): List<Skill> {
         val out = ArrayList<Skill>()

@@ -311,7 +311,7 @@ class MainActivity : Activity() {
                     ui.post {
                         if (myGen != gen) return@post
                         reply.append(partial)
-                        if (done) finish()
+                        if (done) finishReply()
                         else if (cutShort()) return@post
                         else if (LIVE_UPDATE_MS > 0 && SystemClock.uptimeMillis() - lastPaint > LIVE_UPDATE_MS) {
                             lastPaint = SystemClock.uptimeMillis(); render()
@@ -331,7 +331,7 @@ class MainActivity : Activity() {
         return t
     }
 
-    private fun finish() {
+    private fun finishReply() {
         var raw = PLAN_RE.replace(reply.toString(), "")
         if (Regex("```").findAll(raw).count() % 2 == 1) raw += "\n```"   // model hit the token limit mid-file
         val shown = FILE_RE.replace(raw) { m ->
@@ -546,7 +546,7 @@ class MainActivity : Activity() {
         if (c != '.' && c != '!' && c != '?' && c != '\n') return false
         gen++
         try { session?.cancelGenerateResponseAsync() } catch (_: Throwable) {}
-        finish()
+        finishReply()
         return true
     }
 
