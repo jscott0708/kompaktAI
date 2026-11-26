@@ -1,0 +1,5 @@
+# Step 4 only (convert to .task). Use a SEPARATE venv: these pin their own torch.
+litert-torch>=0.8.0     # older alternative: ai-edge-torch>=0.6.0
+mediapipe
+transformers
+safetensors

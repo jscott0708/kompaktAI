@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFFFFF" android:orientation="vertical" android:padding="8dp">
+
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#000000" android:textSize="15sp" android:fontFamily="sans-serif" android:paddingBottom="4dp"/>
+
+    <Button android:id="@+id/btnModel" style="@style/EinkBtn" android:layout_width="match_parent"
+        android:text="Choose model file…" android:visibility="gone"/>
+
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:background="@drawable/box" android:overScrollMode="never"
+        android:scrollbars="none" android:fadingEdge="none" android:padding="6dp">
+        <TextView android:id="@+id/transcript" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="#000000" android:textSize="20sp" android:fontFamily="serif"
+            android:lineSpacingMultiplier="1.15"/>
+    </ScrollView>
+
+    <EditText android:id="@+id/input" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:background="@drawable/box" android:hint="Type here"
+        android:textColor="#000000" android:textSize="20sp" android:fontFamily="serif"
+        android:minLines="1" android:maxLines="3" android:inputType="textCapSentences|textMultiLine|textNoSuggestions" android:imeOptions="flagNoPersonalizedLearning" android:padding="8dp"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:orientation="horizontal">
+        <Button android:id="@+id/btnSend" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="2" android:text="Send"/>
+        <Button android:id="@+id/btnUp" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Up"/>
+        <Button android:id="@+id/btnDown" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Down"/>
+        <Button android:id="@+id/btnNew" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="New"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnThink" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Think: off"/>
+        <Button android:id="@+id/btnTier" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Fast"/>
+        <Button android:id="@+id/btnFolder" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Folder"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnGood" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Good"/>
+        <Button android:id="@+id/btnFix" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Fix"/>
+        <Button android:id="@+id/btnTeach" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Teach"/>
+        <Button android:id="@+id/btnLessons" style="@style/EinkBtn" android:layout_width="0dp" android:layout_weight="1" android:text="Lessons"/>
+    </LinearLayout>
+</LinearLayout>

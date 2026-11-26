@@ -1,0 +1,11 @@
+<resources>
+    <!-- Android 15+: keep the classic layout (no drawing under the status/navigation bars). -->
+    <style name="Theme.Eink" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:colorAccent">@android:color/black</item>
+        <item name="android:textColorPrimary">@android:color/black</item>
+        <item name="android:textColorHint">#555555</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+model-cache/
+model-tmp/
+build/
+.gradle/
+local.properties
+.idea/
